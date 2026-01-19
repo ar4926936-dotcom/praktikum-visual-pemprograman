@@ -1,0 +1,98 @@
+
+
+Version:	3.50
+CmdLine:	C:\Users\PcLab\OneDrive\Documents\NetBeansProjects\DataMahasiswa\dist\DataMahasiswa.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\PcLab\OneDrive\Documents\NetBeansProjects\DataMahasiswa\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.008.000
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\ProgramData\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\GitHub CLI\;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Users\PcLab\AppData\Local\Microsoft\WindowsApps;C:\Users\PcLab\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\flutter\bin;C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\Android;C:\Users\PcLab\AppData\Roaming\Composer\vendor\bin;C:\Program Files (x86)\Jar2Exe Wizard\;C:\Program Files\Java\jre-1.8\bin
+JRE paths:	;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\ProgramData\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\GitHub CLI\;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Users\PcLab\AppData\Local\Microsoft\WindowsApps;C:\Users\PcLab\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\flutter\bin;C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\Android;C:\Users\PcLab\AppData\Roaming\Composer\vendor\bin;C:\Program Files (x86)\Jar2Exe Wizard\;C:\Program Files\Java\jre-1.8\bin
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\ProgramData\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\system32\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Git\cmd\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\GitHub CLI\bin\javaw.exe (not found)
+Check launcher:	C:\xampp\php\bin\javaw.exe (not found)
+Check launcher:	C:\ProgramData\ComposerSetup\bin\javaw.exe (not found)
+Check launcher:	C:\Users\PcLab\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\PcLab\AppData\Local\Programs\Microsoft VS Code\bin\javaw.exe (not found)
+Check launcher:	C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\flutter\bin\javaw.exe (not found)
+Check launcher:	C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\Android\bin\javaw.exe (not found)
+Check launcher:	C:\Users\PcLab\AppData\Roaming\Composer\vendor\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Jar2Exe Wizard\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe (OK)
+Version string: 1.008.000_401 / 64-Bit (OK)
+Main class:	FromMahasiswa
+Add classpath:	lib\sqlite-jdbc-3.7.2.jar
+Launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\PcLab\OneDrive\Documents\NetBeansProjects\DataMahasiswa\dist\DataMahasiswa.exe;lib\sqlite-jdbc-3.7.2.jar" FromMahasiswa
+Args length:	140/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\PcLab\OneDrive\Documents\NetBeansProjects\DataMahasiswa\dist\DataMahasiswa.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\PcLab\OneDrive\Documents\NetBeansProjects\DataMahasiswa\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.024.000
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\ProgramData\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\GitHub CLI\;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Users\PcLab\AppData\Local\Microsoft\WindowsApps;C:\Users\PcLab\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\flutter\bin;C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\Android;C:\Users\PcLab\AppData\Roaming\Composer\vendor\bin;C:\Program Files (x86)\Jar2Exe Wizard\;C:\Program Files\Java\jre-1.8\bin
+JRE paths:	;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\ProgramData\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\GitHub CLI\;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Users\PcLab\AppData\Local\Microsoft\WindowsApps;C:\Users\PcLab\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\flutter\bin;C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\Android;C:\Users\PcLab\AppData\Roaming\Composer\vendor\bin;C:\Program Files (x86)\Jar2Exe Wizard\;C:\Program Files\Java\jre-1.8\bin
+Check launcher:	C:\Program Files\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\ProgramData\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\system32\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\Wbem\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\WindowsPowerShell\v1.0\bin\javaw.exe (not found)
+Check launcher:	C:\WINDOWS\System32\OpenSSH\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Git\cmd\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\GitHub CLI\bin\javaw.exe (not found)
+Check launcher:	C:\xampp\php\bin\javaw.exe (not found)
+Check launcher:	C:\ProgramData\ComposerSetup\bin\javaw.exe (not found)
+Check launcher:	C:\Users\PcLab\AppData\Local\Microsoft\WindowsApps\bin\javaw.exe (not found)
+Check launcher:	C:\Users\PcLab\AppData\Local\Programs\Microsoft VS Code\bin\javaw.exe (not found)
+Check launcher:	C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\flutter\bin\javaw.exe (not found)
+Check launcher:	C:\Users\PcLab\OneDrive\Documents\Tool Android Setup\SDK\Android\bin\javaw.exe (not found)
+Check launcher:	C:\Users\PcLab\AppData\Roaming\Composer\vendor\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Jar2Exe Wizard\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Java\jre-1.8\bin\javaw.exe (OK)
+Version string: 1.008.000_401 / 64-Bit (Ignore)
+64-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8
+Version string: 1.008.000 / 64-Bit (Ignore)
+Ignore:		1.008.000
+Check:		SOFTWARE\JavaSoft\Java Runtime Environment\1.8.0_401
+Version string: 1.008.000_401 / 64-Bit (Ignore)
+Ignore:		1.008.000_401
+32-bit search:	SOFTWARE\JavaSoft\Java Runtime Environment...
+64-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+32-bit search:	SOFTWARE\JavaSoft\Java Development Kit...
+64-bit search:	SOFTWARE\JavaSoft\JRE...
+32-bit search:	SOFTWARE\JavaSoft\JRE...
+64-bit search:	SOFTWARE\JavaSoft\JDK...
+Check:		SOFTWARE\JavaSoft\JDK\25
+Version string: 1.025.000 / 64-Bit (OK)
+Check launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe (OK)
+Match:		1.025.000
+Runtime used:	1.025.000 (64-bit)
+Main class:	FromMahasiswa
+Add classpath:	lib\sqlite-jdbc-3.7.2.jar
+Launcher:	C:\Program Files\Java\jdk-25\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\PcLab\OneDrive\Documents\NetBeansProjects\DataMahasiswa\dist\DataMahasiswa.exe;lib\sqlite-jdbc-3.7.2.jar" FromMahasiswa
+Args length:	140/32768 chars
+Exit code:	0
